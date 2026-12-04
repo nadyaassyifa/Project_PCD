@@ -3,6 +3,7 @@
 ## Pengembangan Aplikasi Pengenalan Gestur Tangan untuk Menghasilkan Nada dan Chord Musik secara Real-Time Menggunakan MediaPipe
 
 ## Deskripsi Project
+
 Virtual Piano merupakan aplikasi yang memungkinkan pengguna memainkan musik menggunakan gerakan tangan di depan webcam tanpa harus menggunakan keyboard piano secara langsung.
 
 Aplikasi ini menggunakan teknologi Computer Vision untuk mendeteksi posisi tangan dan mengenali pola gestur jari. Gestur yang terdeteksi kemudian diterjemahkan menjadi nada melodi dan chord musik yang dapat didengar secara langsung.
@@ -10,6 +11,7 @@ Aplikasi ini menggunakan teknologi Computer Vision untuk mendeteksi posisi tanga
 Project ini dikembangkan menggunakan Python, OpenCV, dan MediaPipe Hand Landmarker.
 
 ## Fitur Utama
+
 - **Real-Time Hand Detection:** Mendeteksi gerakan tangan secara langsung menggunakan webcam.
 - **21 Hand Landmarks:** Menggunakan 21 titik landmark untuk mengetahui posisi bagian-bagian tangan.
 - **Hand Gesture Recognition:** Mengenali tujuh pola gestur untuk menghasilkan nada melodi.
@@ -21,14 +23,17 @@ Project ini dikembangkan menggunakan Python, OpenCV, dan MediaPipe Hand Landmark
 - **Real-Time Audio:** Menghasilkan suara berdasarkan gestur yang terdeteksi.
 
 ## Teknologi yang Digunakan
-Teknologi yang Digunakan
-- Python – Bahasa pemrograman utama.
-- OpenCV – Digunakan untuk mengakses webcam dan menampilkan gambar.
-- MediaPipe – Digunakan untuk mendeteksi tangan dan menghasilkan 21 titik landmark.
-- NumPy – Membantu perhitungan numerik dan pembuatan gelombang suara.
-- Pygame – Digunakan untuk mengelola dan memainkan audio.
+
+| Teknologi | Kegunaan                                                   |
+| --------- | ---------------------------------------------------------- |
+| Python    | Bahasa pemrograman utama                                   |
+| OpenCV    | Mengakses webcam dan menampilkan gambar                    |
+| MediaPipe | Mendeteksi tangan dan menghasilkan landmark                |
+| NumPy     | Membantu perhitungan numerik dan pembuatan gelombang suara |
+| Pygame    | Mengelola dan memainkan audio                              |
 
 ## Cara Kerja Aplikasi
+
 1. Webcam mengambil gambar tangan pengguna secara real-time.
 2. OpenCV membaca gambar dari kamera.
 3. MediaPipe Hand Landmarker mendeteksi tangan dan menghasilkan 21 titik landmark.
@@ -38,6 +43,8 @@ Teknologi yang Digunakan
 7. Pygame memainkan suara sesuai hasil pengenalan gestur.
 
 ## Struktur Project
+
+```text
 VirtualPiano/
 │
 ├── assets/
@@ -56,28 +63,50 @@ VirtualPiano/
 │
 ├── .gitignore
 └── README.md
+```
 
 ## Instalasi dan Menjalankan Project
+
 ### 1. Clone Repository
-git clone (https://github.com/nadyaassyifa/Project_PCD.git)
+
+```bash
+git clone https://github.com/USERNAME_KAMU/VirtualPiano.git
+```
 
 Masuk ke folder project:
+
+```bash
 cd VirtualPiano
+```
 
 ### 2. Membuat Virtual Environment
+
+```bash
 python -m venv .venv
+```
 
 Aktifkan virtual environment menggunakan Windows PowerShell:
+
+```powershell
 .\.venv\Scripts\Activate.ps1
+```
 
 ### 3. Install Library
+
+```bash
 pip install opencv-python mediapipe pygame-ce numpy
+```
 
 ### 4. Menjalankan Aplikasi
+
+```bash
 python src/hand_gesture_music.py
+```
+
 Pastikan webcam dapat digunakan dan file model serta sampel suara tersedia di dalam folder `assets`.
 
 ## Model Deteksi Tangan
+
 Project ini menggunakan **MediaPipe Hand Landmarker** sebagai model untuk mendeteksi tangan.
 
 Model yang digunakan merupakan pretrained model, sehingga tidak dilakukan proses training dari awal. MediaPipe menghasilkan 21 landmark pada setiap tangan yang terdeteksi. Informasi tersebut kemudian diolah menggunakan aturan pengenalan gestur yang dibuat dalam program.
@@ -85,6 +114,7 @@ Model yang digunakan merupakan pretrained model, sehingga tidak dilakukan proses
 Dengan demikian, MediaPipe bertugas mendeteksi tangan, sedangkan proses pemetaan gestur menjadi nada dan chord dilakukan melalui logika program.
 
 ## Sistem Audio
+
 Aplikasi menggunakan dua pendekatan untuk menghasilkan suara:
 
 - **Melodi:** Menggunakan sampel suara piano berformat OGG.
@@ -93,12 +123,14 @@ Aplikasi menggunakan dua pendekatan untuk menghasilkan suara:
 Pygame digunakan untuk mengelola pemutaran suara tersebut.
 
 ## Catatan
+
 - Aplikasi membutuhkan webcam untuk mendeteksi gerakan tangan.
 - Pencahayaan dan posisi tangan dapat memengaruhi hasil deteksi.
 - Gestur yang dikenali terbatas pada pola yang telah ditentukan dalam program.
 - File model dan sampel audio harus tersedia agar aplikasi dapat berjalan.
 
 ## Pengembang
+
 Project ini dikembangkan sebagai project pembelajaran dalam bidang Computer Vision dan pengenalan gestur tangan menggunakan Python.
 
 **Project Name:** Virtual Piano – Hand Gesture Music
