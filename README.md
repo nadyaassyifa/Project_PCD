@@ -70,7 +70,7 @@ VirtualPiano/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/USERNAME_KAMU/VirtualPiano.git
+git clone (https://github.com/nadyaassyifa/Project_PCD.git)
 ```
 
 Masuk ke folder project:
